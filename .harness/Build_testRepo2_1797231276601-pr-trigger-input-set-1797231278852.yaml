@@ -1,0 +1,14 @@
+inputSet:
+  name: Build_testRepo2_1797231276601-pr-trigger-input-set
+  identifier: Build_testRepo2_1797231276601prtriggerinputset
+  orgIdentifier: default
+  projectIdentifier: shivamtest
+  pipeline:
+    identifier: Build_testRepo2_1797231276601
+    properties:
+      ci:
+        codebase:
+          build:
+            type: PR
+            spec:
+              number: <+trigger.prNumber>
